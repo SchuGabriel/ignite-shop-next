@@ -2,6 +2,16 @@
 const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
-}
 
-module.exports = nextConfig
+  images: {
+    domains: ["files.stripe.com"],
+  },
+
+  experimental: {
+    images: {
+      allowFutreImage: true,
+    },
+  },
+};
+
+module.exports = nextConfig;
